@@ -3,14 +3,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=220&section=header&text=Akshobya%20A%20S&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer%20in%20the%20Making&descSize=18&descAlignY=56" width="100%" alt="Header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=620&lines=Building+full-stack+apps+with+Django+%26+JS;Shipping+real+projects%2C+not+just+tutorials;ISE+%40+NIE+Mysuru+%E2%80%A2+Class+of+2027;Open+to+internships+%26+fresher+roles" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=620&lines=Building+MERN+%26+Django+apps+with+AI;Shipping+real+projects%2C+not+just+tutorials;ISE+%40+NIE+Mysuru+%E2%80%A2+Class+of+2027;Open+to+internships+%26+fresher+roles" alt="Typing intro" />
 
 <br/>
 
 <a href="https://akshobyaas.github.io"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
 <a href="https://linkedin.com/in/akshobyaas"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:asakshobya@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://ak-pitlog.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-PitLog-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="PitLog live"/></a>
 
 </div>
 
@@ -21,7 +20,7 @@
 name:      Akshobya A S
 education: B.E. Information Science & Engineering @ NIE Mysuru (VTU) — 2027
 location:  Mysuru, Karnataka, India
-focus:     [ Django backends, REST APIs, clean responsive UIs ]
+focus:     [ MERN & Django apps, applied AI (RAG, CNNs), offline-first PWAs ]
 currently: AI-based crop disease detection & smart farming guidance (major project)
 looking_for: Full Stack / SDE internships & fresher roles
 off_keyboard: [ motorcycles, photography, Kannada music ]
@@ -32,56 +31,39 @@ off_keyboard: [ motorcycles, photography, Kannada music ]
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,django,js,html,css,java,c&theme=dark" alt="Languages & frameworks"/>
+<img src="https://skillicons.dev/icons?i=js,python,java,c,react,vite,tailwind,html,css&theme=dark" alt="Languages and frontend"/>
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,git,github,vercel,vscode&theme=dark" alt="Databases & tools"/>
-
-<!-- Uncomment once Ecoride (MERN) is public, so the claim is backed by code:
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,ts&theme=dark" alt="MERN stack"/>
--->
+<img src="https://skillicons.dev/icons?i=nodejs,express,django,mongodb,postgres,mysql,redis,tensorflow,docker,git,vercel&theme=dark" alt="Backend, data, ML and tools"/>
 
 </div>
 
 <!-- ===================== PROJECTS ===================== -->
 ## 🚀 Featured Projects
 
-### ⛽ [PitLog — Vehicle Fuel & Service Tracker](https://github.com/akshobyaas/fuel-service-tracker) &nbsp;·&nbsp; [**Live ↗**](https://ak-pitlog.vercel.app)
+### 🌾 [Smart Farming Guidance System](https://github.com/akshobyaas/farmmjr) — B.E. Major Project (team of 2)
+Diagnoses crop diseases from a leaf photo with a **MobileNetV2 CNN** (9 classes across black pepper, rice and arecanut, **93.7% test accuracy**), plus weather-driven disease-risk alerts, a crop lifecycle tracker, a farming diary and a **Gemini-powered Kannada voice assistant**.
 
-An installable PWA for bike and car owners to log fill-ups, track tank-to-tank mileage, manage service history, and get alerts before documents expire.
+`Django` `React` `TensorFlow` `MobileNetV2` `Gemini`
 
-- Email-OTP registration and login, with expiry, attempt lockout and resend cooldown
-- Per-user document storage on Backblaze B2 (S3-compatible), with expiry status tracking
-- Chart.js analytics: mileage trends, monthly cost, cost per km, service breakdown
-- PWA with offline fallback, WCAG 2.1 AA accessibility, dark/light/auto themes, CSV export
-- Custom `manage.py check` warnings that catch unsafe production config
+### 📚 [AI Semester Companion](https://github.com/akshobyaas/ai-semester-companion)
+Upload a syllabus and notes; get a unit-by-unit study roadmap, AI lessons, adaptive quizzes, **SM-2 spaced-repetition** flashcards and doubt answers cited from your own files. **RAG** with local sentence-transformer embeddings and cosine search over MongoDB, Redis LLM caching, JWT auth, 28 Jest tests and multi-stage Docker builds.
 
-`Django 5.2` `PostgreSQL` `Backblaze B2` `Chart.js` `WhiteNoise` `PWA`
+`MongoDB` `Express` `React` `Node.js` `OpenAI` `Redis` `Docker`
 
-### 🖥️ [ISHMS — Intelligent System Health Monitoring](https://github.com/akshobyaas/ishms)
+### 🏫 [Haajari — Offline-First School Attendance](https://github.com/akshobyaas/haajari) &nbsp;·&nbsp; [**Live ↗**](https://haajari.onrender.com/login)
+Kannada-first attendance for Karnataka government schools. One-tap marking that **works offline and syncs without duplicates**, parent absence alerts, QR pickup passes, live headcount dashboard and printable monthly registers.
 
-A real-time telemetry dashboard that samples CPU, memory, temperature and power every 2 seconds, flags anomalies, and diagnoses the likely cause (memory leak, overheating, power spike…).
+`MERN` `PWA` `IndexedDB` `Workbox` `i18n`
 
-- Live dashboard with real-time charts, anomaly history and CSV export
-- scikit-learn model plus a rule-based root-cause engine with confidence scores
-- REST API for live data, history, manual tests and offline CSV analysis
+### 🗺️ [Namma Kannada](https://github.com/akshobyaas/nammakannada-ak) &nbsp;·&nbsp; [**Live ↗**](https://nammakannada-ak.vercel.app)
+🏆 **Second Runner-Up, Kannada Digital Innovation Hackathon 2026.** An interactive dialect map of Karnataka: 482 sourced regional words across 21 places, with pronunciation guides and voice clips.
 
-`Django` `Python` `scikit-learn` `pandas` `psutil` `Chart.js`
+`JavaScript` `Vercel` `Maps` `Audio`
 
-<!-- Uncomment each block once the repo is PUBLIC (the links 404 while private).
+### ⛽ [PitLog — Vehicle Fuel & Service Tracker](https://github.com/akshobyaas/fuel-service-tracker)
+Django PWA for fuel logs, tank-to-tank mileage, service history and document expiry alerts, with Chart.js analytics. Email-OTP sign-up, login throttling and per-user data isolation, backed by 22 automated tests.
 
-### 🚗 [Ecoride — Car Pooling Platform](https://github.com/akshobyaas/ecoride)
-
-A full-stack ride-sharing app with authentication, ride posting and booking.
-
-`React` `TypeScript` `Node.js` `Express` `MongoDB`
-
-### 📅 [Timetable Scheduler — Genetic Algorithm](https://github.com/akshobyaas/timetable_ga)
-
-Generates conflict-free academic timetables using custom fitness, selection, crossover and mutation strategies.
-
-`Python` `Genetic Algorithms`
--->
+`Django` `PostgreSQL` `Chart.js` `PWA`
 
 <!-- ===================== STATS ===================== -->
 ## 📊 GitHub Activity
