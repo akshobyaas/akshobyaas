@@ -60,7 +60,7 @@ Upload a syllabus and notes; get a unit-by-unit study roadmap, AI lessons, adapt
 
 `MongoDB` `Express` `React` `Node.js` `OpenAI` `Redis` `Docker`
 
-### 🏫 [Haajari — Offline-First School Attendance](https://github.com/akshobyaas/haajari) &nbsp;·&nbsp; [**Demo video ↗**](https://github.com/akshobyaas/haajari/blob/main/docs/haajari-demo.mp4)
+### 🏫 [Haajari — Offline-First School Attendance](https://github.com/akshobyaas/haajari) &nbsp;·&nbsp; [**Live ↗**](https://haajari.onrender.com/login) &nbsp;·&nbsp; [**Demo video ↗**](https://github.com/akshobyaas/haajari/blob/main/docs/haajari-demo.mp4)
 Kannada-first attendance for Karnataka government schools. One-tap marking that **works offline and syncs without duplicates**, parent absence alerts, QR pickup passes, live headcount dashboard and printable monthly registers.
 
 `MERN` `PWA` `IndexedDB` `Workbox` `i18n`
