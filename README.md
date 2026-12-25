@@ -20,7 +20,7 @@
 name:      Akshobya A S
 education: B.E. Information Science & Engineering @ NIE Mysuru (VTU) — 2027
 location:  Mysuru, Karnataka, India
-focus:     [ MERN & Django apps, applied AI (RAG, CNNs), offline-first PWAs ]
+focus:     [ MERN & Django apps, applied AI (RAG, agents, CNNs), offline-first PWAs ]
 currently: AI-based crop disease detection & smart farming guidance (major project)
 looking_for: Full Stack / SDE internships & fresher roles
 off_keyboard: [ motorcycles, photography, Kannada music ]
@@ -45,12 +45,22 @@ Diagnoses crop diseases from a leaf photo with a **MobileNetV2 CNN** (9 classes 
 
 `Django` `React` `TensorFlow` `MobileNetV2` `Gemini`
 
+### 📝 [BriefReady](https://github.com/akshobyaas/briefready) &nbsp;·&nbsp; [**Live ↗**](https://briefready-ak.vercel.app)
+Turns a vague client message or WhatsApp chat into a clear project brief: what's **confirmed, unclear, missing and excluded**, each backed by the client's exact words. The AI proposes, code checks every quote, and a readiness score shows what to ask next.
+
+`TypeScript` `React` `Vite` `Gemini` `Vercel`
+
+### 🤖 [HR & IT Helpdesk Agent](https://github.com/akshobyaas/hr-it-helpdesk-agent)
+Answers policy questions with **cited sources**, looks up employee data through a custom **MCP server**, and blocks prompt injection and personal-data leaks. Works by text or voice, and passes its 12-question evaluation.
+
+`LangGraph` `Gemini` `pgvector` `PostgreSQL` `MCP` `Docker`
+
 ### 📚 [AI Semester Companion](https://github.com/akshobyaas/ai-semester-companion)
 Upload a syllabus and notes; get a unit-by-unit study roadmap, AI lessons, adaptive quizzes, **SM-2 spaced-repetition** flashcards and doubt answers cited from your own files. **RAG** with local sentence-transformer embeddings and cosine search over MongoDB, Redis LLM caching, JWT auth, 28 Jest tests and multi-stage Docker builds.
 
 `MongoDB` `Express` `React` `Node.js` `OpenAI` `Redis` `Docker`
 
-### 🏫 [Haajari — Offline-First School Attendance](https://github.com/akshobyaas/haajari) &nbsp;·&nbsp; [**Live ↗**](https://haajari.onrender.com/login)
+### 🏫 [Haajari — Offline-First School Attendance](https://github.com/akshobyaas/haajari) &nbsp;·&nbsp; [**Demo video ↗**](https://github.com/akshobyaas/haajari/blob/main/docs/haajari-demo.mp4)
 Kannada-first attendance for Karnataka government schools. One-tap marking that **works offline and syncs without duplicates**, parent absence alerts, QR pickup passes, live headcount dashboard and printable monthly registers.
 
 `MERN` `PWA` `IndexedDB` `Workbox` `i18n`
