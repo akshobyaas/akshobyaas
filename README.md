@@ -45,6 +45,11 @@ Diagnoses crop diseases from a leaf photo with a **MobileNetV2 CNN** (9 classes 
 
 `Django` `React` `TensorFlow` `MobileNetV2` `Gemini`
 
+### 📂 [lsproj](https://lsproj.vercel.app) &nbsp;·&nbsp; [**Live ↗**](https://lsproj.vercel.app)
+A free site where developers show their projects and get honest reviews from other developers. Reviewers **pin notes to exact spots on screenshots**, and a **project check** scores any link for speed, accessibility, mobile layout and link preview. Access rules and posting limits are enforced in **Postgres**, and every push runs unit, database and whole-site tests.
+
+`Next.js` `React` `TypeScript` `Supabase` `Three.js` `Vercel`
+
 ### 📝 [BriefReady](https://github.com/akshobyaas/briefready) &nbsp;·&nbsp; [**Live ↗**](https://briefready-ak.vercel.app)
 Turns a vague client message or WhatsApp chat into a clear project brief: what's **confirmed, unclear, missing and excluded**, each backed by the client's exact words. The AI proposes, code checks every quote, and a readiness score shows what to ask next.
 
